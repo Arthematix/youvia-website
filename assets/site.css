@@ -188,3 +188,14 @@ footer .base span { margin-right: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
 }
 @media (min-width: 901px) { .tile.flip { flex-direction: row-reverse; } }
+
+.hero .copy, .dark .copy { text-wrap: balance; }
+
+/* How It Works */
+.nav a.item, .pill { white-space: nowrap; }
+.finale span.pill { white-space: normal; }
+.having { padding: clamp(96px, 11vw, 160px) 0 clamp(64px, 7vw, 96px); }
+@media (max-width: 734px) {
+  .nav .wrap { gap: clamp(8px, 4vw, 16px); }
+  .nav a.item { font-size: 13px; }
+}
