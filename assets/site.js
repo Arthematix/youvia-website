@@ -1,13 +1,12 @@
-// Paste the App Store link here on launch day; every "coming soon" label becomes a download button.
+// Paste the App Store link here on launch day; every App Store badge starts working and "Coming soon" goes away.
 const APP_STORE_URL = "";
 
 if (APP_STORE_URL) {
-  for (const el of document.querySelectorAll("[data-store]")) {
-    const link = document.createElement("a");
-    link.className = el.className;
-    link.href = APP_STORE_URL;
-    link.textContent = el.dataset.store;
-    el.replaceWith(link);
+  for (const badge of document.querySelectorAll(".badge")) {
+    badge.href = APP_STORE_URL;
+    badge.removeAttribute("aria-disabled");
+    badge.removeAttribute("role");
+    badge.nextElementSibling.remove();
   }
 }
 
