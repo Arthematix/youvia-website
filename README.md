@@ -9,4 +9,6 @@ The Youvia website. Plain HTML, CSS and JavaScript with no build step.
 - `assets/img/app-store.svg`: Apple's official badge, used unchanged
 - `assets/img/iphone.webp`: the iPhone frame with a see-through screen, laid over every `screen-*.webp` (804 x 1748)
 
+After changing `site.css` or `site.js`, run `sh version.sh` before publishing, so visitors never get a new page with an old style file.
+
 Preview locally with `python3 -m http.server 4173`.
